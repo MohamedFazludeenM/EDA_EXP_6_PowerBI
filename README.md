@@ -88,4 +88,3 @@ Provide suitable recommendations to improve patient tracking, authorization mana
 ## Result :
 
 Thus, the healthcare patient tracking data was successfully analyzed using Power BI, and an interactive dashboard was developed to identify important patient patterns, cases requiring attention, and operational insights for healthcare management.
-### 6. Develop an Interactive Dashboard
